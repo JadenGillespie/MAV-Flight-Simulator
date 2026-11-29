@@ -1,8 +1,9 @@
-#include "physics.h"
+#include "physics_ball.h"
+#include "physics_consts.h"
 #include <fcntl.h>
 #include <unistd.h>
 
-#define ARR_LEN 55
+#define ARR_LEN 100
 
 static const double time_inc = 1.0 / 60.0; 
 static const char *path_vel_true  = "./test/test_logs/velocity_true.dat"; //cwd is the MAV-Flight-Simulator repo
@@ -34,11 +35,11 @@ void test (void) {
 
         true_vy [i] = vel_true.y;
         true_py [i] = pos_true.y;
-        gravdrag (&pos_true, &vel_true, &accel_true, time_inc);
+        gravdrag_ball (&pos_true, &vel_true, &accel_true, time_inc);
 
         approx_vy [i] = vel_ode.y;
         approx_py [i] = pos_ode.y; 
-        gravdrag_ode (&pos_ode, &prev_pos_ode, &vel_ode, &accel_ode, time_inc);
+        gravdrag_ode_ball (&pos_ode, &prev_pos_ode, &vel_ode, &accel_ode, time_inc);
     }
 
     int file_true_vel = open (path_vel_true, O_TRUNC | O_WRONLY, 0644);
