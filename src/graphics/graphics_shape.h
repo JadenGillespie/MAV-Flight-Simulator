@@ -16,6 +16,14 @@ typedef struct vec2
     double y;
 } vec2_t;
 
+typedef struct vec3 {
+
+    double x;
+    double y;
+    double z;
+
+} vec3_t;
+
 typedef struct graphics_shape_info
 {
     graphics_shape_type shape_type;
