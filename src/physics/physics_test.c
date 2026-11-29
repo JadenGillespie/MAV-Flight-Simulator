@@ -1,15 +1,8 @@
 #include "physics_ball.h"
 #include "physics_consts.h"
+#include "physics_test.h"
 #include <fcntl.h>
 #include <unistd.h>
-
-#define ARR_LEN 100
-
-static const double time_inc = 1.0 / 60.0; 
-static const char *path_vel_true  = "./test/test_logs/velocity_true.dat"; //cwd is the MAV-Flight-Simulator repo
-static const char *path_vel_ode = "./test/test_logs/velocity_ode.dat";
-static const char *path_pos_true = "./test/test_logs/position_true.dat"; 
-static const char *path_pos_ode = "./test/test_logs/position_ode.dat";
 
 
 void test (void) {
@@ -24,7 +17,7 @@ void test (void) {
     static vec2_t accel_true; 
 
     static vec2_t pos_ode;
-    pos_ode.y = 0;
+    pos_ode.y = 0; //init position required for position 
     static vec2_t vel_ode;  
     static vec2_t accel_ode; 
 
