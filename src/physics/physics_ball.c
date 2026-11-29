@@ -2,7 +2,15 @@
 #include "physics_consts.h"
 
 
-void update_forces_ball(vec2_t *position, vec2_t *velocity, vec2_t *acceleration, const double time_inc) { 
+void init_physics_ball (vec2_t init_pos, vec2_t init_vel, vec2_t *position, vec2_t *velocity) {
+
+    *position = init_pos; 
+    *velocity = init_vel;
+
+}
+
+
+void update_forces_ball (vec2_t *position, vec2_t *velocity, vec2_t *acceleration, const double time_inc) { 
 
     const vec2_t a0 = *acceleration; 
     const vec2_t v0 = *velocity; 
