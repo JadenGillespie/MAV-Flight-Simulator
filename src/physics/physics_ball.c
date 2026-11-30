@@ -9,15 +9,6 @@ void init_physics_ball (vec2_t init_pos, vec2_t init_vel, vec2_t *position, vec2
 
 }
 
-
-void update_forces_ball (vec2_t *position, vec2_t *velocity, vec2_t *acceleration, const double time_inc) { 
-
-    const vec2_t a0 = *acceleration; 
-    const vec2_t v0 = *velocity; 
-    const vec2_t p0 = *position; 
-
-}
-
 //stopped passing v0, p0 initial conditions for efficiency. Will require a intialzer funciton for position and velocity
 
 void gravdrag_ball (vec2_t *position, vec2_t *velocity, vec2_t *acceleration, const double time_inc) { 

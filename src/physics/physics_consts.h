@@ -16,9 +16,14 @@
 #define pi M_PI
 
 //temporarily defined for testing
-#define density 1000
-#define Cd 0.70
-#define mass 40
+#define density 1000.0
+#define Cd 0.05 //dimensionless
+#define mass 40.0
 #define area_frontal 0.2
 
+#define wing_planform 1.0 //m^2
+#define wing_chord 0.30 //m
+#define prop_area 0.30 //m^2
+#define Cprop 0.75 //dimensionless
+#define Cl 0.75 //dimensionless
 #endif
